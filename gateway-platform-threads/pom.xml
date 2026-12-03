@@ -1,0 +1,7 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>
+<parent><groupId>edu.networkmonitoring</groupId><artifactId>network-monitoring-gateway</artifactId><version>1.0-SNAPSHOT</version></parent>
+<artifactId>gateway-platform-threads</artifactId>
+<dependencies><dependency><groupId>edu.networkmonitoring</groupId><artifactId>gateway-core</artifactId><version>${project.version}</version></dependency></dependencies>
+<properties><app.mainClass>edu.networkmonitoring.gateway.GatewayServer</app.mainClass></properties><build><finalName>gateway-platform-threads</finalName><plugins><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-shade-plugin</artifactId></plugin></plugins></build>
+</project>
+
